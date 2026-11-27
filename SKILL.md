@@ -13,7 +13,7 @@ description: 制作"纸墙可爱风"中文 PPT（暖白纸底、纸墙紫门线�
 
 ## 流程
 
-1. **检查环境**：`bash <skill>/scripts/check_env.sh`。缺什么按提示装（ppt-master、librsvg、ghostscript、imagemagick），全部 OK 才继续。
+1. **检查环境**：`bash <skill>/scripts/check_env.sh`。缺什么就按提示直接替用户装（ppt-master、librsvg、ghostscript、imagemagick），装完重跑，全部 OK 才继续。用户不用提前装依赖。机器上没有 Homebrew 时，安装要输入开机密码，请用户自己在终端运行 https://brew.sh 首页那条命令，装好后你再继续。
 2. **问清内容**（缺了才问，一次问完）：主题和听众、时长或页数、章节划分、分享人署名、插画主角是谁（一只猫、一个小人、吉祥物……）、成品文件名。用户已给大纲或文稿就直接用。
 3. **建项目**：`bash <skill>/scripts/new_project.sh <英文项目名> <父目录>`。会建好 `<项目名>_ppt169_<日期>/`，复制自带插画，并放一份 10 页示例 `deck.py`（6 种高密度正文页）。
 4. **写 deck.py**：把示例换成真实内容。每张正文页先从 `references/recipes.md` 选一个配方再填内容；函数参数见 `references/layouts.md`，风格和文字规则见 `references/style.md`。插画位先放自带线稿占位。
